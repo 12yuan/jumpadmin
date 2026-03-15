@@ -1,0 +1,64 @@
+.glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    border-radius: 12px;
+    padding: 1.5rem;
+    position: relative;
+    overflow: hidden;
+    transition: var(--transition-normal);
+}
+
+.glass-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+    transition: var(--transition-slow);
+}
+
+.glass-card:hover::before {
+    left: 100%;
+}
+
+.glass-card:hover {
+    border-color: var(--neon-cyan);
+    box-shadow: 0 0 30px rgba(0, 255, 255, 0.2), inset 0 0 30px rgba(0, 255, 255, 0.05);
+    transform: translateY(-2px);
+}
+
+.glass-card-primary {
+    border-color: rgba(0, 255, 255, 0.3);
+}
+
+.glass-card-success {
+    border-color: rgba(57, 255, 20, 0.3);
+    background: rgba(57, 255, 20, 0.05);
+}
+
+.glass-card-warning {
+    border-color: rgba(255, 170, 0, 0.3);
+    background: rgba(255, 170, 0, 0.05);
+}
+
+.glass-card-danger {
+    border-color: rgba(255, 56, 100, 0.3);
+    background: rgba(255, 56, 100, 0.05);
+}
+
+.glass-card-static {
+    transform: none;
+}
+
+.glass-card-static:hover::before {
+    display: none;
+}
+
+.glass-card-static:hover {
+    transform: none;
+    box-shadow: none;
+}

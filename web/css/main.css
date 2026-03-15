@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap');
+
+@import 'core/variables.css';
+@import 'core/reset.css';
+@import 'core/utilities.css';
+
+@import 'components/card.css';
+@import 'components/button.css';
+@import 'components/table.css';
+
+@import 'effects/scanlines.css';
+@import 'effects/glow.css';
+@import 'effects/glitch.css';
+@import 'effects/hologram.css';

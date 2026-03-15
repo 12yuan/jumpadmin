@@ -1,0 +1,84 @@
+.glow-text {
+    text-shadow: 0 0 5px currentColor, 0 0 10px currentColor, 0 0 20px currentColor;
+}
+
+.glow-text-sm {
+    text-shadow: 0 0 5px currentColor, 0 0 10px currentColor;
+}
+
+.glow-text-lg {
+    text-shadow: 0 0 5px currentColor, 0 0 15px currentColor, 0 0 30px currentColor, 0 0 50px currentColor;
+}
+
+.glow-cyan {
+    color: var(--neon-cyan);
+    text-shadow: 0 0 5px var(--neon-cyan), 0 0 10px var(--neon-cyan), 0 0 20px var(--neon-cyan);
+}
+
+.glow-magenta {
+    color: var(--neon-magenta);
+    text-shadow: 0 0 5px var(--neon-magenta), 0 0 10px var(--neon-magenta), 0 0 20px var(--neon-magenta);
+}
+
+.glow-green {
+    color: var(--neon-green);
+    text-shadow: 0 0 5px var(--neon-green), 0 0 10px var(--neon-green), 0 0 20px var(--neon-green);
+}
+
+.glow-yellow {
+    color: var(--amber-glow);
+    text-shadow: 0 0 5px var(--amber-glow), 0 0 10px var(--amber-glow), 0 0 20px var(--amber-glow);
+}
+
+.glow-red {
+    color: var(--alert-lava);
+    text-shadow: 0 0 5px var(--alert-lava), 0 0 10px var(--alert-lava), 0 0 20px var(--alert-lava);
+}
+
+.glow-box {
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.3), 0 0 20px rgba(0, 255, 255, 0.2), 0 0 30px rgba(0, 255, 255, 0.1);
+}
+
+.glow-box-cyan {
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.4), 0 0 30px rgba(0, 255, 255, 0.2);
+}
+
+.glow-box-magenta {
+    box-shadow: 0 0 15px rgba(255, 0, 255, 0.4), 0 0 30px rgba(255, 0, 255, 0.2);
+}
+
+.glow-box-green {
+    box-shadow: 0 0 15px rgba(57, 255, 20, 0.4), 0 0 30px rgba(57, 255, 20, 0.2);
+}
+
+.glow-box-red {
+    box-shadow: 0 0 15px rgba(255, 56, 100, 0.4), 0 0 30px rgba(255, 56, 100, 0.2);
+}
+
+.neon-border {
+    border: 1px solid var(--neon-cyan);
+    box-shadow: 0 0 5px var(--neon-cyan), inset 0 0 5px rgba(0, 255, 255, 0.1);
+}
+
+.neon-border-magenta {
+    border: 1px solid var(--neon-magenta);
+    box-shadow: 0 0 5px var(--neon-magenta), inset 0 0 5px rgba(255, 0, 255, 0.1);
+}
+
+.neon-border-green {
+    border: 1px solid var(--neon-green);
+    box-shadow: 0 0 5px var(--neon-green), inset 0 0 5px rgba(57, 255, 20, 0.1);
+}
+
+@keyframes glowPulse {
+    0%, 100% { 
+        text-shadow: 0 0 5px currentColor, 0 0 10px currentColor;
+    }
+    50% { 
+        text-shadow: 0 0 10px currentColor, 0 0 20px currentColor, 0 0 30px currentColor;
+    }
+}
+
+.glow-pulse {
+    animation: glowPulse 2s ease-in-out infinite;
+}

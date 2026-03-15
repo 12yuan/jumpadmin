@@ -1,0 +1,80 @@
+.scanlines {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: var(--z-scanlines);
+    background: repeating-linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.1) 0px,
+        rgba(0, 0, 0, 0.1) 1px,
+        transparent 1px,
+        transparent 2px
+    );
+    animation: scanlineMove 8s linear infinite;
+}
+
+.scanlines::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        to bottom,
+        rgba(255, 255, 255, 0.03) 0%,
+        transparent 50%,
+        rgba(0, 0, 0, 0.1) 100%
+    );
+}
+
+@keyframes scanlineMove {
+    0% { background-position: 0 0; }
+    100% { background-position: 0 100%; }
+}
+
+.scanlines-active {
+    animation: scanlineMove 2s linear infinite;
+}
+
+.scanlines-idle {
+    animation: scanlineMove 12s linear infinite;
+}
+
+.scanlines-alert {
+    animation: scanlineMove 0.5s linear infinite;
+    background: repeating-linear-gradient(
+        0deg,
+        rgba(255, 56, 100, 0.05) 0px,
+        rgba(255, 56, 100, 0.05) 1px,
+        transparent 1px,
+        transparent 3px
+    );
+}
+
+.scanlines-vignette {
+    background: radial-gradient(ellipse at center, transparent 0%, rgba(0, 0, 0, 0.4) 100%);
+}
+
+.scanlines-moving-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--neon-cyan), transparent);
+    opacity: 0.3;
+    z-index: calc(var(--z-scanlines) + 1);
+    animation: movingBar 4s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes movingBar {
+    0% { top: -2px; opacity: 0; }
+    10% { opacity: 0.3; }
+    90% { opacity: 0.3; }
+    100% { top: 100%; opacity: 0; }
+}

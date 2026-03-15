@@ -1,0 +1,13 @@
+[Unit]
+Description=Jump Admin Monitor
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/gyuan/jumpadmin
+ExecStart=/home/gyuan/jumpadmin/bin/monitor
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

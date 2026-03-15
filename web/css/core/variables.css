@@ -1,0 +1,61 @@
+:root {
+    --neon-cyan: #00ffff;
+    --neon-magenta: #ff00ff;
+    --neon-yellow: #ffff00;
+    --neon-green: #39ff14;
+    --cyber-dark: #0a0a0a;
+    --cyber-deep: #000011;
+    
+    --plasma-deep: #b026ff;
+    --amber-glow: #ffaa00;
+    --matrix-dark: #0d3b00;
+    --void-black: #050508;
+    --deep-space: #000011;
+    
+    --eve-core: #00f5d4;
+    --eve-eye: #00ffff;
+    --alert-lava: #ff3864;
+    --data-ash: #475569;
+    --hologram-white: rgba(224, 231, 255, 0.9);
+    
+    --glass-bg: rgba(10, 10, 20, 0.7);
+    --glass-border: rgba(0, 255, 255, 0.2);
+    --glass-highlight: rgba(255, 255, 255, 0.1);
+    
+    --font-primary: 'Orbitron', 'Rajdhani', 'Share Tech Mono', monospace;
+    --font-display: 'Exo 2', 'Orbitron', sans-serif;
+    
+    --shadow-neon: 0 0 10px var(--neon-cyan), 0 0 20px var(--neon-cyan), 0 0 40px var(--neon-cyan);
+    --shadow-magenta: 0 0 10px var(--neon-magenta), 0 0 20px var(--neon-magenta);
+    --shadow-glow: 0 0 15px rgba(0, 255, 255, 0.5);
+    
+    --transition-fast: 0.15s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.5s ease;
+    
+    --z-background: -1;
+    --z-scanlines: 100;
+    --z-glass: 10;
+    --z-modal: 1000;
+    --z-tooltip: 1100;
+}
+
+[data-theme="matrix"] {
+    --neon-cyan: #00ff00;
+    --neon-magenta: #00ff00;
+    --neon-yellow: #00ff00;
+    --neon-green: #00ff00;
+    --cyber-dark: #000000;
+    --glass-bg: rgba(0, 20, 0, 0.8);
+    --glass-border: rgba(0, 255, 0, 0.3);
+}
+
+[data-theme="amber"] {
+    --neon-cyan: #ffaa00;
+    --neon-magenta: #ff6600;
+    --neon-yellow: #ffcc00;
+    --neon-green: #ffaa00;
+    --cyber-dark: #1a1000;
+    --glass-bg: rgba(30, 20, 0, 0.8);
+    --glass-border: rgba(255, 170, 0, 0.3);
+}

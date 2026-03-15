@@ -1,0 +1,13 @@
+[Unit]
+Description=Jump Admin CMD Server
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/gyuan/jumpadmin
+ExecStart=/home/gyuan/jumpadmin/bin/cmd
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target
